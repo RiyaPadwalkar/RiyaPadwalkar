@@ -1,7 +1,8 @@
+![logo](https://github.com/RiyaPadwalkar/RiyaPadwalkar/blob/main/Grey%20and%20Black%20Simple%20Marketing%20LinkedIn%20Banner.png)
 <h1 align="center">Hi 👋, I'm Riya Padwalkar</h1>
 <h3 align="center">Creating practical AI and web solutions to tackle real-world challenges and keep learning every day.</h3>
 
-<img align="right" alt="coding" width="400" src="https://i.pinimg.com/originals/e7/26/c7/e726c74ac081eed50feee1433d12c998.gif">
+<img align="right" alt="coding" width="350" height="350" src="https://i.pinimg.com/originals/e7/26/c7/e726c74ac081eed50feee1433d12c998.gif">
 
 - 🔭 I’m currently working on **Images Auto Enhancement**
 
